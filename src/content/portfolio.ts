@@ -87,24 +87,6 @@ export const experiences: ExperienceRecord[] = [
 
 export const projects: ProjectRecord[] = [
   {
-    id: "PRJ-001",
-    name: "PERCEPTION",
-    status: "ONLINE",
-    technologies: "Next.js / TypeScript / Supabase / D3 + TopoJSON",
-    updated: "2026-06-08",
-    description:
-      "Civic web app for searching politicians and comparing candidate profiles through a map-first interface.",
-    primaryLink: {
-      label: "OPEN LIVE APP",
-      href: "https://thefinalcoder.github.io/perception/",
-      external: true,
-    },
-    source: {
-      label: "PRIVATE",
-      href: null,
-    },
-  },
-  {
     id: "PRJ-002",
     name: "QUICKSORT ANALYSIS",
     status: "COMPLETE",
@@ -166,10 +148,6 @@ export const updates: UpdateRecord[] = [
     isNew: true,
   },
   {
-    date: "2026-06-08",
-    message: "Refined Perception profile metrics and search.",
-  },
-  {
     date: "2025-03-02",
     message: "Published the QuickSort analysis.",
   },
@@ -184,11 +162,6 @@ export const personalLinks: ExternalLink[] = [
   {
     label: "GitHub",
     href: "https://github.com/thefinalcoder",
-    external: true,
-  },
-  {
-    label: "Perception",
-    href: "https://thefinalcoder.github.io/perception/",
     external: true,
   },
   {
